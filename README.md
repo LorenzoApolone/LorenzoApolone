@@ -1,16 +1,21 @@
 ## Hi there 👋
 
-<!--
-**LorenzoApolone/LorenzoApolone** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Lorenzo Apolone**, a Master's student in High Performance Computing Engineering at **Politecnico di Milano**. I am currently carrying out a research project at **ETH Zurich** in the [Scalable Parallel Computing Laboratory (SPCL)](https://spcl.inf.ethz.ch), led by Prof. Torsten Hoefler.
 
-Here are some ideas to get you started:
+### 🛠️ Skills
+- **Python**
+- **C++** 
+- **HPC**
+- **MPI**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+### 🌱 Currently learning
+- High Performance Computing paradigms
+- Machine Learning 
+
+### 📫 Contact
+- Email: apolonelorenzo@gmail.com
+- LinkedIn: lorenzoapolone
